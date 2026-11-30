@@ -61,7 +61,7 @@
   },
   "dependencies": {
     "@ninshorg/core": "0.1.1",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.0"
   },
   "keywords": [
     "ninsho",
